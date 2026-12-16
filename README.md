@@ -6,4 +6,4 @@ Founder of @Bruncsoft
 
 I build:
 
-Websites, Apps, Automation, AI Tools
+Websites, Apps, Automations, AI Tools
